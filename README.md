@@ -17,7 +17,7 @@ This project focuses on analyzing E-commerce sales data using Microsoft Power BI
 2. Product Analysis
 3. Customer Analysis
 4. Operations Analysis
-5. Salesperson Analysis
+
 
 ## Key DAX Measures
 - Total Sales
